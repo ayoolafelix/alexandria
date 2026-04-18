@@ -1,0 +1,8 @@
+node_modules/
+.env
+__pycache__/
+*.pyc
+storage/shards/*.json
+storage/shards/*.json.gz
+data/*.db
+.DS_Store

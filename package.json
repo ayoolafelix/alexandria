@@ -1,0 +1,19 @@
+{
+  "name": "arxiv-knowledge-graph-explorer",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'No build step required for static frontend'",
+    "pipeline": "python3 data/pipeline.py"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "@vercel/node": "^5.7.11"
+  }
+}

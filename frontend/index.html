@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ArXiv Knowledge Graph Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>ArXiv Knowledge Graph Explorer</h1>
+        <p>Interactive 3D graph of arXiv papers with grounded relationships and deterministic synthesis.</p>
+      </header>
+
+      <main>
+        <section id="graph-panel">
+          <div id="graph"></div>
+          <div id="legend">
+            <h2>Legend</h2>
+            <div><span class="dot cluster"></span> Cluster node</div>
+            <div><span class="dot bridge"></span> Bridge node</div>
+            <div><span class="dot floater"></span> Floater node</div>
+          </div>
+        </section>
+
+        <aside id="sidebar">
+          <div class="panel" id="details">
+            <h2>Paper details</h2>
+            <div id="paper-content">Click a node to inspect a paper.</div>
+          </div>
+          <div class="panel" id="analysis">
+            <h2>Edge synthesis</h2>
+            <div id="synthesis-content">Select an edge to compare two papers.</div>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="https://unpkg.com/three@0.158.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/3d-force-graph@1.78.0/dist/3d-force-graph.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
